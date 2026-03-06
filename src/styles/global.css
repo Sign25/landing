@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --beige:    #F5E9D3;
+    --terracot: #D58A6A;
+    --mint:     #A9C9B3;
+    --graphite: #4A4A4A;
+    --lavender: #C4B2D1;
+    --gold:     #E69C4E;
+    --azure:    #246075;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#F5E9D3] text-[#4A4A4A] font-montserrat;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+  }
+}
+
+@layer utilities {
+  .font-montserrat { font-family: 'Montserrat', sans-serif; }
+}
+
+/* Анимации входа */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+}
+.fade-in {
+  opacity: 0;
+}

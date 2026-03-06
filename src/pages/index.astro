@@ -1,0 +1,389 @@
+---
+import '../styles/global.css';
+---
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ohana Market — Вместе быть просто</title>
+  <meta name="description" content="Ohana — производитель одежды из натуральных тканей для всей семьи. Домашняя одежда, халаты, пижамы, обувь и средства гигиены. Где забота о близких начинается с заботы о себе." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body class="bg-beige font-montserrat text-graphite overflow-x-hidden">
+
+  <!-- HEADER -->
+  <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 px-6 md:px-12">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="/" class="text-2xl font-bold text-graphite tracking-tight">
+        Ohana
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="#about" class="hover:text-terracot transition-colors">О бренде</a>
+        <a href="#categories" class="hover:text-terracot transition-colors">Коллекции</a>
+        <a href="#values" class="hover:text-terracot transition-colors">Ценности</a>
+        <a href="#community" class="hover:text-terracot transition-colors">Сообщество</a>
+        <a href="#subscribe" class="bg-terracot text-white px-5 py-2 rounded-full hover:bg-[#c07050] transition-colors">Подписаться</a>
+      </nav>
+      <button id="burger" class="md:hidden flex flex-col gap-1.5 p-2">
+        <span class="w-6 h-0.5 bg-graphite block transition-all"></span>
+        <span class="w-6 h-0.5 bg-graphite block transition-all"></span>
+        <span class="w-6 h-0.5 bg-graphite block transition-all"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" class="fixed inset-0 bg-beige z-40 flex flex-col items-center justify-center gap-8 text-2xl font-semibold hidden">
+    <a href="#about" class="mobile-link hover:text-terracot transition-colors">О бренде</a>
+    <a href="#categories" class="mobile-link hover:text-terracot transition-colors">Коллекции</a>
+    <a href="#values" class="mobile-link hover:text-terracot transition-colors">Ценности</a>
+    <a href="#community" class="mobile-link hover:text-terracot transition-colors">Сообщество</a>
+    <a href="#subscribe" class="mobile-link bg-terracot text-white px-8 py-3 rounded-full">Подписаться</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero" class="min-h-screen flex items-center relative overflow-hidden pt-20">
+    <!-- Паттерн-фон из графемы -->
+    <div class="absolute inset-0 opacity-5 pointer-events-none" id="pattern-bg"></div>
+
+    <div class="max-w-7xl mx-auto px-6 md:px-12 grid md:grid-cols-2 gap-12 items-center py-20">
+      <div>
+        <div id="hero-label" class="fade-up inline-block bg-mint/30 text-graphite text-sm font-medium px-4 py-1.5 rounded-full mb-6">
+          Натуральные ткани · Для всей семьи
+        </div>
+        <h1 id="hero-title" class="fade-up text-5xl md:text-7xl font-bold leading-tight mb-6" style="animation-delay:0.1s">
+          Вместе<br/>
+          <span class="text-terracot">быть</span><br/>
+          просто
+        </h1>
+        <p id="hero-desc" class="fade-up text-lg text-graphite/70 max-w-md mb-8 leading-relaxed" style="animation-delay:0.2s">
+          Ohana — это уют, который можно потрогать. Мягкие пижамы, тёплые халаты, домашняя обувь и средства гигиены для всей семьи.
+        </p>
+        <div id="hero-cta" class="fade-up flex flex-wrap gap-4" style="animation-delay:0.3s">
+          <a href="#categories" class="bg-terracot text-white px-8 py-3.5 rounded-full font-semibold hover:bg-[#c07050] transition-all hover:scale-105 active:scale-95">
+            Смотреть коллекции
+          </a>
+          <a href="#about" class="border-2 border-graphite/20 text-graphite px-8 py-3.5 rounded-full font-semibold hover:border-terracot hover:text-terracot transition-all">
+            О бренде
+          </a>
+        </div>
+        <div id="hero-stats" class="fade-up flex gap-8 mt-12" style="animation-delay:0.4s">
+          <div>
+            <div class="text-3xl font-bold text-terracot">10+</div>
+            <div class="text-sm text-graphite/60">лет на рынке</div>
+          </div>
+          <div class="w-px bg-graphite/10"></div>
+          <div>
+            <div class="text-3xl font-bold text-terracot">100%</div>
+            <div class="text-sm text-graphite/60">натуральные ткани</div>
+          </div>
+          <div class="w-px bg-graphite/10"></div>
+          <div>
+            <div class="text-3xl font-bold text-terracot">50К+</div>
+            <div class="text-sm text-graphite/60">семей с нами</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Правая часть — декоративная -->
+      <div id="hero-visual" class="fade-in relative hidden md:block" style="animation-delay:0.2s">
+        <div class="relative w-full aspect-square max-w-lg mx-auto">
+          <!-- Большой круг -->
+          <div class="absolute inset-0 rounded-full bg-mint/20 animate-pulse-slow"></div>
+          <!-- Средний круг -->
+          <div class="absolute inset-8 rounded-full bg-terracot/10"></div>
+          <!-- Центр -->
+          <div class="absolute inset-0 flex items-center justify-center">
+            <div class="text-center">
+              <svg viewBox="0 0 200 80" class="w-48 fill-graphite" xmlns="http://www.w3.org/2000/svg">
+                <text x="50%" y="65" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="700" font-size="52" letter-spacing="-2">Ohana</text>
+              </svg>
+              <p class="text-graphite/40 text-sm mt-2 tracking-widest uppercase">где забота о близких<br/>начинается с заботы о себе</p>
+            </div>
+          </div>
+          <!-- Плавающие карточки -->
+          <div class="absolute -right-4 top-12 bg-white rounded-2xl shadow-lg p-3 flex items-center gap-3 float-card-1">
+            <div class="w-10 h-10 rounded-xl bg-mint flex items-center justify-center text-xl">🌿</div>
+            <div>
+              <div class="text-xs font-semibold">Натуральный хлопок</div>
+              <div class="text-xs text-graphite/50">95% хлопок</div>
+            </div>
+          </div>
+          <div class="absolute -left-4 bottom-20 bg-white rounded-2xl shadow-lg p-3 flex items-center gap-3 float-card-2">
+            <div class="w-10 h-10 rounded-xl bg-lavender flex items-center justify-center text-xl">🏠</div>
+            <div>
+              <div class="text-xs font-semibold">Для всей семьи</div>
+              <div class="text-xs text-graphite/50">Взрослые и дети</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Скролл-индикатор -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-graphite/40">
+      <span class="text-xs tracking-widest uppercase">Листать</span>
+      <div class="w-px h-12 bg-graphite/20 animate-bounce-slow"></div>
+    </div>
+  </section>
+
+  <!-- О БРЕНДЕ -->
+  <section id="about" class="py-24 px-6 md:px-12">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div>
+          <div class="scroll-reveal inline-block text-terracot text-sm font-semibold tracking-widest uppercase mb-4">О нас</div>
+          <h2 class="scroll-reveal text-4xl md:text-5xl font-bold leading-tight mb-6">
+            Мы не бренд —<br/>
+            <span class="text-terracot">мы живём</span><br/>
+            с вами дома
+          </h2>
+          <p class="scroll-reveal text-graphite/70 leading-relaxed mb-6">
+            Ohana — это производитель одежды из натуральных тканей для всей семьи. Мы делаем уют доступным, сочетая качество, экологичность и сбалансированную цену.
+          </p>
+          <p class="scroll-reveal text-graphite/70 leading-relaxed mb-8">
+            Наши коллекции объединяют модные акценты и вечную классику. Только безопасные материалы и продуманный дизайн — от одежды до средств гигиены.
+          </p>
+          <div class="scroll-reveal flex flex-col gap-4">
+            {[
+              { icon: '🌿', text: 'Натуральные, безопасные материалы' },
+              { icon: '👨‍👩‍👧‍👦', text: 'Для взрослых, подростков и детей' },
+              { icon: '💛', text: 'Разумные цены без компромиссов' },
+            ].map(item => (
+              <div class="flex items-center gap-3">
+                <span class="text-2xl">{item.icon}</span>
+                <span class="text-graphite/80 font-medium">{item.text}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div class="scroll-reveal grid grid-cols-2 gap-4">
+          {[
+            { title: 'Заботливый', sub: 'Ядро идентичности', color: 'bg-terracot/10', accent: 'text-terracot', icon: '🤍' },
+            { title: 'Дружелюбный', sub: 'Связующее звено', color: 'bg-mint/20', accent: 'text-mint', icon: '🤝' },
+            { title: 'Простодушный', sub: 'Эмоциональная окраска', color: 'bg-lavender/20', accent: 'text-[#9b7fb5]', icon: '✨' },
+            { title: 'Семья', sub: 'Главная ценность', color: 'bg-gold/10', accent: 'text-gold', icon: '🏡' },
+          ].map(card => (
+            <div class={`${card.color} rounded-3xl p-6 hover:scale-105 transition-transform duration-300`}>
+              <div class="text-3xl mb-3">{card.icon}</div>
+              <div class={`font-bold text-lg mb-1 ${card.accent}`}>{card.title}</div>
+              <div class="text-xs text-graphite/60">{card.sub}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАТЕГОРИИ -->
+  <section id="categories" class="py-24 px-6 md:px-12 bg-white/40">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <div class="scroll-reveal inline-block text-terracot text-sm font-semibold tracking-widest uppercase mb-4">Коллекции</div>
+        <h2 class="scroll-reveal text-4xl md:text-5xl font-bold">Всё для домашнего уюта</h2>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+        {[
+          { name: 'Пижамы', sub: 'Для сладкого сна', icon: '🌙', color: 'bg-lavender/20', link: 'https://vk.com/ohana_market' },
+          { name: 'Халаты', sub: 'Мягкие и тёплые', icon: '☕', color: 'bg-terracot/10', link: 'https://vk.com/ohana_market' },
+          { name: 'Домашняя одежда', sub: 'Комфорт каждый день', icon: '🏠', color: 'bg-mint/20', link: 'https://vk.com/ohana_market' },
+          { name: 'Для детей', sub: 'Безопасно и мило', icon: '🌟', color: 'bg-gold/10', link: 'https://vk.com/ohana_market' },
+        ].map((cat, i) => (
+          <a href={cat.link} target="_blank" class={`scroll-reveal ${cat.color} rounded-3xl p-6 md:p-8 flex flex-col gap-4 hover:scale-105 transition-all duration-300 group cursor-pointer`}>
+            <div class="text-4xl md:text-5xl">{cat.icon}</div>
+            <div>
+              <div class="font-bold text-lg md:text-xl">{cat.name}</div>
+              <div class="text-sm text-graphite/60 mt-1">{cat.sub}</div>
+            </div>
+            <div class="mt-auto flex items-center gap-2 text-terracot text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity">
+              Смотреть
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ЦЕННОСТИ -->
+  <section id="values" class="py-24 px-6 md:px-12">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <div class="scroll-reveal inline-block text-terracot text-sm font-semibold tracking-widest uppercase mb-4">Наши ценности</div>
+        <h2 class="scroll-reveal text-4xl md:text-5xl font-bold">Что делает нас нами</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        {[
+          { num: '01', title: 'Семья как высшая ценность', text: 'Главное в жизни — близкие люди и моменты, проведённые вместе. Мы помогаем создавать семейные ритуалы.', color: 'border-terracot' },
+          { num: '02', title: 'Простота во всём', text: 'Комфорт без лишних условий. Не усложняем: наши решения интуитивно понятны, а вещи не требуют особого ухода.', color: 'border-mint' },
+          { num: '03', title: 'Забота как образ мышления', text: 'Каждый продукт создаётся с мыслью о том, как он сделает жизнь клиента чуть легче и теплее.', color: 'border-lavender' },
+          { num: '04', title: 'Уют без условностей', text: 'Нет понятия «идеальный дом» — есть пространство, где вам комфортно. Мы не диктуем правила.', color: 'border-gold' },
+          { num: '05', title: 'Радость в мелочах', text: 'Замечаем маленькие моменты счастья. Наши продукты — помощники для создания таких мгновений.', color: 'border-azure' },
+          { num: '06', title: 'Сообщество, не аудитория', text: 'Те, кто выбирает нас — не покупатели, а часть большой семьи Ohana. Вместе мы формируем культуру уюта.', color: 'border-terracot' },
+        ].map(v => (
+          <div class={`scroll-reveal border-l-4 ${v.color} pl-6 py-2 hover:translate-x-2 transition-transform duration-300`}>
+            <div class="text-graphite/20 text-4xl font-bold mb-3">{v.num}</div>
+            <h3 class="font-bold text-lg mb-2">{v.title}</h3>
+            <p class="text-graphite/60 text-sm leading-relaxed">{v.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- СООБЩЕСТВО / СОЦСЕТИ -->
+  <section id="community" class="py-24 px-6 md:px-12 bg-graphite text-white">
+    <div class="max-w-7xl mx-auto text-center">
+      <div class="scroll-reveal inline-block text-mint text-sm font-semibold tracking-widest uppercase mb-4">Сообщество</div>
+      <h2 class="scroll-reveal text-4xl md:text-5xl font-bold mb-6">
+        Присоединяйтесь<br/>
+        <span class="text-terracot">к семье Ohana</span>
+      </h2>
+      <p class="scroll-reveal text-white/60 max-w-xl mx-auto mb-12 leading-relaxed">
+        Розыгрыши, новинки, советы по уюту и честные отзывы — всё это в наших соцсетях. Там тоже происходит кое-что интересное!
+      </p>
+      <div class="scroll-reveal flex flex-wrap justify-center gap-4">
+        {[
+          { name: 'ВКонтакте', icon: '💙', url: 'https://vk.com/ohana_market', color: 'bg-[#0077FF]' },
+          { name: 'Telegram', icon: '✈️', url: 'https://t.me/ohanamarketshop', color: 'bg-[#229ED9]' },
+          { name: 'Одноклассники', icon: '🧡', url: 'https://m.ok.ru/group/70000000530566', color: 'bg-[#EE8208]' },
+          { name: 'Wibes', icon: '🌊', url: 'https://wibes.ru/author/187859', color: 'bg-[#6C63FF]' },
+        ].map(s => (
+          <a href={s.url} target="_blank" rel="noopener" class={`${s.color} text-white px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:scale-105 transition-transform`}>
+            <span>{s.icon}</span>
+            <span>{s.name}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОДПИСКА -->
+  <section id="subscribe" class="py-24 px-6 md:px-12">
+    <div class="max-w-3xl mx-auto text-center">
+      <div class="scroll-reveal inline-block text-terracot text-sm font-semibold tracking-widest uppercase mb-4">Клуб Ohana</div>
+      <h2 class="scroll-reveal text-4xl md:text-5xl font-bold mb-6">
+        Подпишитесь на<br/>
+        <span class="text-terracot">подарки и новинки</span>
+      </h2>
+      <p class="scroll-reveal text-graphite/60 mb-10 leading-relaxed">
+        Оставьте своё имя, почту и телефон, чтобы первыми узнавать о наших специальных подарках и крупных розыгрышах. Никакого спама — только хорошие новости.
+      </p>
+      <form class="scroll-reveal flex flex-col sm:flex-row gap-3 max-w-xl mx-auto" id="subscribe-form">
+        <input type="text" placeholder="Ваше имя" class="flex-1 px-5 py-3.5 rounded-full border border-graphite/20 bg-white focus:outline-none focus:border-terracot transition-colors" required />
+        <input type="email" placeholder="Email" class="flex-1 px-5 py-3.5 rounded-full border border-graphite/20 bg-white focus:outline-none focus:border-terracot transition-colors" required />
+        <button type="submit" class="bg-terracot text-white px-8 py-3.5 rounded-full font-semibold hover:bg-[#c07050] transition-all hover:scale-105 active:scale-95 whitespace-nowrap">
+          Хочу подарки 🎁
+        </button>
+      </form>
+      <p class="scroll-reveal text-xs text-graphite/40 mt-4">Ваши данные в безопасности. Только хорошие новости.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-graphite text-white/60 py-12 px-6 md:px-12">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <div class="text-white text-xl font-bold mb-1">Ohana Market</div>
+        <div class="text-sm">Омск, ул. 26-я Линия, д. 85А</div>
+        <div class="text-sm">+7 939 829-27-03 · info@ohanamarket.ru</div>
+      </div>
+      <div class="text-sm text-center">
+        © 2026 ООО «Охана Маркет». Все права защищены.
+      </div>
+      <div class="flex gap-4 text-sm">
+        <a href="/privacy" class="hover:text-white transition-colors">Политика конфиденциальности</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    import gsap from 'gsap';
+    import { ScrollTrigger } from 'gsap/ScrollTrigger';
+
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Hero анимации
+    gsap.to('.fade-up', {
+      opacity: 1,
+      y: 0,
+      duration: 0.8,
+      stagger: 0.15,
+      ease: 'power3.out',
+      delay: 0.3,
+    });
+    gsap.to('.fade-in', {
+      opacity: 1,
+      duration: 1,
+      ease: 'power2.out',
+      delay: 0.5,
+    });
+
+    // Scroll анимации
+    gsap.utils.toArray('.scroll-reveal').forEach((el) => {
+      gsap.fromTo(el,
+        { opacity: 0, y: 30 },
+        {
+          opacity: 1,
+          y: 0,
+          duration: 0.7,
+          ease: 'power2.out',
+          scrollTrigger: {
+            trigger: el,
+            start: 'top 85%',
+            toggleActions: 'play none none none',
+          },
+        }
+      );
+    });
+
+    // Header sticky
+    ScrollTrigger.create({
+      start: 100,
+      onEnter: () => document.getElementById('header').classList.add('bg-beige/95', 'shadow-sm', 'backdrop-blur-sm'),
+      onLeaveBack: () => document.getElementById('header').classList.remove('bg-beige/95', 'shadow-sm', 'backdrop-blur-sm'),
+    });
+
+    // Burger menu
+    const burger = document.getElementById('burger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    burger?.addEventListener('click', () => {
+      mobileMenu?.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu?.classList.add('hidden'));
+    });
+
+    // Floating cards
+    gsap.to('.float-card-1', { y: -12, duration: 2.5, repeat: -1, yoyo: true, ease: 'sine.inOut' });
+    gsap.to('.float-card-2', { y: 12, duration: 3, repeat: -1, yoyo: true, ease: 'sine.inOut', delay: 0.5 });
+
+    // Subscribe form
+    document.getElementById('subscribe-form')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const btn = e.target.querySelector('button');
+      btn.textContent = '✅ Готово!';
+      btn.classList.add('bg-mint');
+      btn.disabled = true;
+    });
+  </script>
+
+  <style>
+    @keyframes pulse-slow {
+      0%, 100% { transform: scale(1); opacity: 0.2; }
+      50% { transform: scale(1.05); opacity: 0.3; }
+    }
+    @keyframes bounce-slow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(8px); }
+    }
+    .animate-pulse-slow { animation: pulse-slow 4s ease-in-out infinite; }
+    .animate-bounce-slow { animation: bounce-slow 2s ease-in-out infinite; }
+  </style>
+
+</body>
+</html>
